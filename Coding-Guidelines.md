@@ -4,7 +4,7 @@ Erste Zeile: Methodennamen mit Parameter
 n+1. Zeile: Zeile leerlassen
 n+2. Zeile Methodencode
 2. Letzte Zeile einer Methode hat keinen Punkt, wenn sie return ist.
-3. Blöcke in einer Zeile, wenn nur ein Aufruf. Ausnahme: die Zeile wir sonst zu weit.
+3. Blöcke in einer Zeile, wenn nur ein Aufruf. Ausnahme: die Zeile wird sonst zu weit. Dann startet der Blockkörper in einer neuen Zeile.
 4. Blöcke wie
 [ <br>
 statement1. <br>
