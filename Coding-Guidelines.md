@@ -16,6 +16,6 @@ Bedingung <br>
     ifTrue: {siehe 3&4} <br>
     ifFalse: {siehe 3&4} <br>
 6. Keine ein-Buchstaben-Variablen
-7. Wenn möglich Variablen immer a<Klasse> oder semantisch a<Objekt>
+7. Wenn möglich Variablen immer a[Klasse] oder semantisch a[Objekt]
 8. getter / setter nur, wenn von außen auf die Variablen zugegriffen werden soll
 
